@@ -1,0 +1,227 @@
+:root {
+    --primary-color: #ffffff;
+    --secondary-color: #11b9f6;
+    --accent-color: #305061;
+    --text-color: #000000;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* Header Styling */
+header {
+    margin: 80px auto 30px;
+    max-width: 1200px;
+    padding: 0 20px;
+    text-align: center;
+}
+
+header h1 {
+    color:#010405;
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+    letter-spacing: -1px;
+}
+
+/* Programs Section */
+.programs-section {
+    margin: 40px auto;
+    max-width: 1200px;
+    padding: 0 20px;
+}
+
+.filter-dropdown {
+    padding: 12px 20px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    width: 200px;
+    font-size: 1rem;
+    background: white;
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    background-size: 1em;
+}
+
+.cards-container {
+    display: flex;
+    overflow-x: auto;
+    gap: 30px;
+    padding-bottom: 30px;
+    scrollbar-width: thin;
+    scrollbar-color: var(--secondary-color) #f1f1f1;
+}
+
+.cards-container::-webkit-scrollbar {
+    height: 8px;
+}
+
+.cards-container::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.cards-container::-webkit-scrollbar-thumb {
+    background-color: var(--secondary-color);
+    border-radius: 20px;
+}
+
+.program-card {
+    min-width: 320px;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.program-card:hover {
+    transform: translateY(-5px);
+}
+
+.program-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* Buttons */
+.btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.btn-primary {
+    background-color: var(--secondary-color);
+    color: white;
+    display: block;
+    width: 100%;
+    margin-top: 15px;
+}
+
+.btn-primary:hover {
+    background-color: var(--accent-color);
+    transform: scale(1.02);
+}
+
+/* Ratings Section */
+.rating-summary {
+    text-align: center;
+    margin: 60px auto;
+    max-width: 1200px;
+    padding: 0 20px;
+}
+
+.rating-summary h2 {
+    font-size: 3rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.reviews-container {
+    display: flex;
+    gap: 25px;
+    overflow-x: auto;
+    padding-bottom: 20px;
+}
+
+.review-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    min-width: 280px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.see-more {
+    color: var(--secondary-color);
+    text-decoration: none;
+    font-weight: 600;
+    margin-left: 8px;
+}
+
+.see-more:hover {
+    text-decoration: underline;
+}
+
+/* Feedback Form */
+.feedback-form {
+    max-width: 800px;
+    margin: 50px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.rating-input {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.rating-emoji {
+    font-size: 32px;
+    cursor: pointer;
+    margin: 0 8px;
+    transition: transform 0.2s ease;
+}
+
+.rating-emoji:hover {
+    transform: scale(1.2);
+}
+
+textarea {
+    width: 100%;
+    height: 150px;
+    margin: 15px 0;
+    padding: 15px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    resize: vertical;
+    font-family: inherit;
+}
+
+.btn-secondary {
+    background-color: #666;
+    color: white;
+    margin-left: 15px;
+}
+
+.btn-secondary:hover {
+    background-color: #555;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    .program-card {
+        min-width: 280px;
+    }
+
+    .feedback-form {
+        margin: 30px 20px;
+        padding: 20px;
+    }
+
+    .rating-emoji {
+        font-size: 28px;
+    }
+}

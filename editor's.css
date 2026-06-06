@@ -1,0 +1,231 @@
+body {
+    background: linear-gradient(to right, #00a651, #00c3ff); /* Adjust colors as needed */
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+
+header {
+    background: rgba(0, 0, 0, 0.7);
+    color:white;
+    text-align: center;
+    padding: 30px 0;
+    font-size: 1.5em;
+}
+nav {
+    background: rgba(5, 96, 60, 0.2);
+    padding: 15px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+nav ul li a:hover {
+    color: rgba(255, 166, 0, 0.926);
+}
+section {
+    max-width: 900px;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s;
+}
+section:hover {
+    transform: scale(1.02);
+}
+h2 {
+    color: rgb(54, 196, 132);
+    border-bottom: 3px solid darkgreen ;
+    padding-bottom: 5px;
+    text-transform: uppercase;
+}
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+ul li {
+    padding: 8px 0;
+}
+ul li a {
+    color: #022c73;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+ul li a:hover {
+    color: #08c2ec;
+}
+footer {
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 20px;
+}
+
+header {
+    background: linear-gradient(to bottom, #2ECC71, #53a2d6);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    
+   
+       
+}
+
+.head {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px; 
+    font-size: 28px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.head img {
+    width: 120px;
+    height: auto;
+    object-fit: contain;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+    font-size: 18px;
+    
+    
+}
+nav ul li {
+    display: inline;
+    margin: 0 30px; 
+   
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+
+}
+nav a:hover {
+    color: #0c1a12;
+    text-shadow: 0px 0px 10px #2ECC71;
+    border-bottom: 5px solid blueviolet;
+    border-radius: 10px;
+}
+footer {
+    height: 100%;
+    padding: 15px;
+    background-color: #2C3E50;
+    color: white;
+    backdrop-filter: blur(10px);
+    font-family: sans-serif;
+    padding-top: 10px;
+}
+
+.footer-logo {
+    width: 100%;
+    margin-right: 30px; 
+}
+
+.footer-logo img {
+    width: 100%;
+    height: auto;
+}
+
+
+.container {
+    width: 1000px;
+    margin: auto;
+    display: flex;
+    align-items: center; 
+}
+
+.footer-content {
+    width: 100%;
+}
+
+.H3 {
+    font-size: 25px;
+    margin-bottom: 15px;
+    text-shadow: 2px 4px 8px rgba(0, 0, 0, 1);
+    text-align: center;
+}
+.footer-content p {
+    width: 180px;
+    margin: auto;
+    padding: 7px;
+}
+      
+  
+.footer-content ul {
+    text-align: center;
+}
+.list {
+    padding: 0;
+    color: white;
+}
+.list li {
+    font-size: 19px;
+    width: auto;
+    text-align: center;
+    list-style-type: none;
+    padding: 7px;
+    position: relative;
+}
+.list li::before {
+    content: "";
+    position: absolute;
+    transform: translate(-50%, -50%);
+    left: 50%;
+    top: 100%;
+    width: 0;
+    height: 2px;
+    background: aqua;
+    transition-duration: 0.5s;
+}
+.list li:hover::before {
+    width: 70px;
+}
+a {
+    text-decoration: none;
+    color: white;
+}
+a:hover {
+    color: aqua;
+}
+
+.bottom-bar {
+    font-size: 15px;
+    backdrop-filter: blur(100px);
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 10px;
+}
+.bottom-bar p {
+    color: white;
+    font-size: 16px;
+}
+

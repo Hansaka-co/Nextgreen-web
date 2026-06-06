@@ -1,0 +1,268 @@
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(to right, #2ECC71, #3498DB);        
+            margin: 0;
+        }
+
+
+        header {
+            background: linear-gradient(to bottom, #2ECC71, #53a2d6);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+        
+            
+        }
+
+        .head {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px; 
+            font-size: 28px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        .head img {
+            width: 120px;
+            height: auto;
+            object-fit: contain;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            text-align: center;
+            font-size: 18px;
+            
+            
+        }
+        nav ul li {
+            display: inline;
+            margin: 0 30px; 
+        
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease, border-bottom 0.3s ease;
+
+        }
+        nav a:hover {
+            color: #0c1a12;
+            text-shadow: 0px 0px 10px #2ECC71;
+            border-bottom: 5px solid blueviolet;
+            border-radius: 10px;
+        }
+        .pic1{
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center; 
+            align-items: center; 
+            
+        }
+        .im1{
+            width: 100%;
+            height: 800px;
+        }
+
+        .tiles {
+            font-size: medium;
+            background-size: cover;
+            background-position: center;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end; 
+            height: 700px; 
+            position: relative;
+            opacity: 0;  
+            animation: fadeIn 0.5s ease-in-out forwards;
+            
+        }
+        
+        .tiles::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('images/sustainable.jpg'); 
+            background-size: cover;
+            background-position: center;
+            filter: blur(5px); 
+           
+        }
+
+        .text-container {
+            display: flex;
+            align-items: center;
+            gap: 20px; 
+            text-shadow: 6px 6px 10px rgba(0, 0, 0, 0.5);
+            -webkit-text-stroke: 0.5px black;
+        }
+
+        .web{
+            display: flex;
+            width: 200px;
+            border-radius: 35px;
+        }
+        
+        .overlay-text {
+            position: absolute;
+            top: 35%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            color: white;
+            font-weight: bold;
+            text-shadow: px 5px 5px rgba(0, 0, 0, 0.7);
+        }
+
+        .overlay-text h1 {
+            font-size: 50px;
+            margin-bottom: 10px;
+        }
+        
+        .overlay-text p {
+            font-size: 30px;
+        }
+
+        .tile {
+            background-color: rgba(145, 107, 182, 0.5);
+            border-radius: 10px;
+            padding: 10px;
+            width: 22%;
+            height: 100px;
+            text-align: center;
+            font-size: 25px;
+            color: rgb(145, 103, 103);
+            
+        
+            display: flex;
+            justify-content: center; 
+            align-items: center; 
+
+            backdrop-filter:blur(10px);
+            
+        }
+
+        .tile a {
+            color: rgb(230, 217, 217);
+            text-decoration: none;
+        }
+        
+        .tile:hover {
+            transform: scale(1.1);
+            box-shadow: 0px 0px 15px #3498DB;
+        }
+        footer {
+            height: 100%;
+            padding: 15px;
+            background-color: #2C3E50;
+            color: white;
+            backdrop-filter: blur(10px);
+            font-family: sans-serif;
+            padding-top: 10px;
+        }
+
+        .footer-logo {
+            width: 100%;
+            margin-right: 30px; 
+        }
+        
+        .footer-logo img {
+            width: 100%;
+            height: auto;
+        }
+        
+    
+        .container {
+            width: 1000px;
+            margin: auto;
+            display: flex;
+            align-items: center; 
+        }
+        
+        .footer-content {
+            width: 100%;
+        }
+
+        .H3 {
+            font-size: 25px;
+            margin-bottom: 15px;
+            text-shadow: 2px 4px 8px rgba(0, 0, 0, 1);
+            text-align: center;
+        }
+        .footer-content p {
+            width: 180px;
+            margin: auto;
+            padding: 7px;
+        }
+              
+          
+        .footer-content ul {
+            text-align: center;
+        }
+        .list {
+            padding: 0;
+            color: white;
+        }
+        .list li {
+            font-size: 19px;
+            width: auto;
+            text-align: center;
+            list-style-type: none;
+            padding: 7px;
+            position: relative;
+        }
+        .list li::before {
+            content: "";
+            position: absolute;
+            transform: translate(-50%, -50%);
+            left: 50%;
+            top: 100%;
+            width: 0;
+            height: 2px;
+            background: aqua;
+            transition-duration: 0.5s;
+        }
+        .list li:hover::before {
+            width: 70px;
+        }
+        a {
+            text-decoration: none;
+            color: white;
+        }
+        a:hover {
+            color: aqua;
+        }
+        
+        .bottom-bar {
+            font-size: 15px;
+            backdrop-filter: blur(100px);
+            text-align: center;
+            padding: 10px 0;
+            margin-top: 10px;
+        }
+        .bottom-bar p {
+            color: white;
+            font-size: 16px;
+        }
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }

@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    color: #0a0404;
+
+}
+
+.wast-management {
+    display: flex;
+    position: relative;
+    min-height: 50px;
+    text-align: center;
+    font-size: 40px;
+    padding: 50px;
+    position: relative; 
+    color: white; 
+    border: 5px white;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.wast-management::before {
+    content: ""; 
+    position: absolute; 
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('images/wast.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    opacity: 0.6; 
+    z-index: -1; 
+    background-position: 0% 15%;
+}
+
+.wast-management h1{
+    color: rgb(226, 177, 43);
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+.go-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #F47932;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.go-top:hover {
+    background: #D95D20;
+}
+
+

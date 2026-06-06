@@ -1,0 +1,253 @@
+body {
+    font-family: 'Poppns', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #2ECC71, #3498DB);
+    text-align: center;
+}
+
+header {
+    background: linear-gradient(to bottom, #2ECC71, #53a2d6);
+    color: rgb(239, 235, 235);
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+
+
+.head {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px; 
+    font-size: 28px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.head img {
+    width: 120px;
+    height: auto;
+    object-fit: contain;
+}
+
+.profile-container {
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    background-color: rgba(240, 248, 255, 0.86);
+    margin-top: 20px;
+    text-align: left;
+}
+
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    text-align: center;
+    flex-direction: column;
+}
+
+.avatar {
+    border-radius: 50%;
+    border: 3px solid #333;
+}
+
+
+.profile-info ul {
+    list-style-type: disc;
+    padding-left: 50px;
+    align-items: center;
+}
+
+.skills-goals ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.skills-goals ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.skill {
+    margin-bottom: 15px;
+}
+
+.skill-name {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.skill-bar-container {
+    width: 75%;
+    background-color: #f6f4f4;
+    border-radius: 5px;
+    height: 12px;
+    position: relative;
+    overflow: hidden;
+    margin: 5px;
+    outline: 2px solid black;
+}
+
+.skill-bar {
+    height: 100%;
+    border-radius: 5px;
+    background: linear-gradient(to right, #6099e0, #2ECC71);
+    transition: width 1s ease-in-out;
+}
+
+
+.volunteering table, .user-details table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.volunteering th, .volunteering td, .user-details th, .user-details td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+.volunteering th:hover, .volunteering td:hover {
+    background-color: rgba(41, 109, 160, 0.553);
+}
+
+.user-details tr:hover {
+    background-color: rgb(140, 153, 158);
+    cursor: pointer;
+}
+
+.icons img {
+    transition: transform 0.3s;
+}
+
+.icons img:hover {
+    transform: scale(1.1);
+}
+
+.contact form input, .contact form textarea {
+    width: 70%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 2px solid #333;
+    border-radius: 5px;
+}
+
+.contact form button {
+    padding: 10px 20px;
+    background: #333;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.contact form button:hover {
+    background: #555;
+}
+
+footer {
+    height: 100%;
+    padding: 15px;
+    background-color: #2C3E50;
+    color: white;
+    backdrop-filter: blur(10px);
+    font-family: sans-serif;
+    padding-top: 10px;
+}
+
+.footer-logo {
+    width: 100%;
+    margin-right: 30px; 
+}
+
+.footer-logo img {
+    width: 100%;
+    height: auto;
+}
+
+
+.container {
+    width: 1000px;
+    margin: auto;
+    display: flex;
+    align-items: center; 
+}
+
+.footer-content {
+    width: 100%;
+}
+
+.H3 {
+    font-size: 25px;
+    margin-bottom: 15px;
+    text-shadow: 2px 4px 8px rgba(0, 0, 0, 1);
+    text-align: center;
+}
+.footer-content p {
+    width: 180px;
+    margin: auto;
+    padding: 7px;
+}
+  
+.elements {
+    font-size: 19px;
+    
+}
+  
+.footer-content ul {
+    text-align: center;
+}
+.list {
+    padding: 0;
+    color: white;
+}
+.list li {
+    font-size: 19px;
+    width: auto;
+    text-align: center;
+    list-style-type: none;
+    padding: 7px;
+    position: relative;
+}
+.list li::before {
+    content: "";
+    position: absolute;
+    transform: translate(-50%, -50%);
+    left: 50%;
+    top: 100%;
+    width: 0;
+    height: 2px;
+    background: aqua;
+    transition-duration: 0.5s;
+}
+.list li:hover::before {
+    width: 70px;
+}
+a {
+    text-decoration: none;
+    color: white;
+}
+a:hover {
+    color: aqua;
+}
+
+.bottom-bar {
+    font-size: 15px;
+    backdrop-filter: blur(100px);
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 10px;
+}
+.bottom-bar p {
+    color: white;
+    font-size: 16px;
+}

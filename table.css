@@ -1,0 +1,233 @@
+/* Table Section Styles */
+.table-section {
+    padding: calc(var(--header-height) + 2rem) var(--spacing-lg) var(--section-padding);
+    background-color: var(--light-color);
+}
+
+.table-header {
+    position: relative;
+    text-align: center;
+    margin-bottom: 3rem;
+    color: white; 
+    padding: 20px; 
+    overflow: hidden;
+}
+
+.table-header::before {
+    content: ""; 
+    position: absolute; 
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('images/heddre.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    opacity: 0.4; 
+    z-index: -1; 
+}
+
+.table-logo {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 1rem;
+    margin-top: 10px;
+
+}
+h1{
+    font-size: 35px;
+    margin-top: -10px;
+}
+ .p{
+    font-size: 20px;
+    margin-top: -10px;
+ }
+/* Table Container */
+.table-container {
+    max-width: var(--max-width);
+    margin: 50px 50px;
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    overflow: hidden;
+}
+
+/* Table Styles */
+.impact-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--white);
+}
+
+/* Header Styles */
+.impact-table thead {
+    background-color: var(--dark-color);
+    color: var(--white);
+}
+
+.header-cell {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    padding: 1.5rem;
+    position: relative;
+    font-size: 25px;
+}
+
+.header-cell span {
+    font-size: 2.5rem;
+}
+
+/* Tooltip Styles */
+.header-cell[data-tooltip]::before {
+    content: attr(data-tooltip);
+    position: absolute;
+    top: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 0.5rem 1rem;
+    background: var(--dark-color);
+    color: var(--white);
+    border-radius: var(--radius-md);
+    font-size: 0.875rem;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    z-index: 1;
+}
+
+.header-cell[data-tooltip]::after {
+    content: '';
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 8px solid transparent;
+    border-top-color: var(--dark-color);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+.header-cell:hover[data-tooltip]::before,
+.header-cell:hover[data-tooltip]::after {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Body Styles */
+.impact-table tbody tr {
+    transition: all 0.3s ease;
+}
+
+.impact-table tbody tr:nth-child(even) {
+    background-color: rgba(236, 240, 241, 0.5);
+}
+
+.impact-table tbody tr:hover {
+    background-color: rgba(46, 204, 113, 0.1);
+    transform: translateX(5px);
+}
+
+.impact-table td {
+    padding: 1.2rem 1.5rem;
+    border-bottom: 1px solid var(--light-color);
+}
+
+/* Region Link Styles */
+.region-link {
+    color: var(--dark-color);
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.region-link:hover {
+    color: var(--primary-color);
+}
+td{
+    text-align: center;
+}
+
+/* Status Icon Styles */
+.status-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.status-icon.achieved {
+    background-color: rgba(46, 204, 113, 0.2);
+    color: var(--primary-color);
+}
+
+.status-icon.in-progress {
+    background-color: rgba(241, 196, 15, 0.2);
+    color: #f1c40f;
+}
+
+.status-icon.needs-attention {
+    background-color: rgba(231, 76, 60, 0.2);
+    color: var(--danger-color);
+}
+
+/* Footer Styles */
+.table-summary {
+    padding: 1.5rem;
+    text-align: center;
+    font-weight: bold;
+    color: var(--dark-color);
+    margin-top: 15px;
+    
+    background-color: rgba(236, 240, 241, 0.5);
+}
+
+/* Responsive Styles */
+@media (max-width: 992px) {
+    .table-container {
+        overflow-x: auto;
+    }
+
+    .impact-table {
+        min-width: 800px;
+    }
+}
+
+@media (max-width: 768px) {
+    .table-section {
+        padding: calc(var(--header-height) + 1rem) var(--spacing-md) var(--section-padding);
+    }
+
+    .table-header h1 {
+        font-size: 2rem;
+    }
+
+    .table-logo {
+        width: 60px;
+        height: 60px;
+    }
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.table-header,
+.table-container {
+    animation: fadeIn 0.5s ease-out forwards;
+} 
